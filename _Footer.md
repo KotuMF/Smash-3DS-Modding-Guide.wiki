@@ -1,0 +1,1 @@
+You can contact me on the ```3DSHacks Discord``` linked [here](https://discord.gg/MWxPgEp).
