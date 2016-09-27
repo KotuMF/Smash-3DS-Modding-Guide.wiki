@@ -1,1 +1,1 @@
-Part 1 - Luma3DS Settings
+[Part 1 - Luma3DS Settings]()
