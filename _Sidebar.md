@@ -1,4 +1,5 @@
 * [Home](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki)
+* [FAQ](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/FAQ)
 * [Troubleshooting](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Troubleshooting)
 
 ---
