@@ -13,4 +13,21 @@
 * [Smash Selector](https://gbatemp.net/attachments/smash-selector-zip.55064/)
 
 ##### Section I - Preparing files
-    
+1. Create a folder called `saltysd` on the root of your SD card.
+2. **Create a folder called `smash1` and `smash2` inside of the folder `saltysd`.**     
+*Folders `smash1` and `smash2` are only necessary for multiple mod setups.
+3. Inside of `smash#`, make a text file named `desc`. Put the mod name inside desc.txt. (Turbo'd or Neos) This labels the folders within Smash Selector.
+4. You should see folders something like [this](http://i.imgur.com/1MUQsYm.jpg) in Turbo'd or Neos' files.    
+*Don't worry if you don't have all these folders. It won't matter until you have files for those folders.
+5. Drag the content of `Turbo'd` or `Neos` into one of the `smash#` folders. There should only be one set per folder.  
+**DO NOT MIX TURBO'D AND NEOS OR ANY MODPACKS TOGETHER.***
+6. Put Smash-Selector.cia on the SD Card somewhere you can find it easily.
+
+---
+
+##### Section II - Overview
+
+**Please ensure before proceeding onto the [next step](), you make sure the directories are correct.**
+
+Here's what it should look like on your SD Card:
+
