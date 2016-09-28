@@ -1,1 +1,1 @@
-Welcome to the Smash3DSModGuide wiki!
+Welcome to my Smash 4 3DS Modding wiki!
