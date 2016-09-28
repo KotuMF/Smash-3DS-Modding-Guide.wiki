@@ -16,5 +16,5 @@
 
 **OPTIONAL**
 
-* [Part 4 - Textures]()
+* [Part 4 - Textures](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Part-4-(Textures))
 * [Part 5 - Custom Music]()
