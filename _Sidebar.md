@@ -1,6 +1,6 @@
 [Home](https://github.com/KotuMF/Smash3DSModGuide/wiki)
 
-[Troubleshooting](https://github.com/KotuMF/Smash3DSModGuide/wiki/Troubleshooting)
+[Troubleshooting](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Troubleshooting)
 
 [Part 1 - Luma3DS Settings](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Part-1--Luma3DS-Settings)
 
