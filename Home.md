@@ -5,3 +5,7 @@ Welcome to my Smash 4 3DS Modding wiki!
 **Please read this Home Page before you begin.**
 
 ---
+
+**Before you start doing this guide, please remember the following:**
+
+**I AM NOT RESPONSIBLE IN ANY WAY FOR ANY BANS THAT MAY OCCUR IN YOUR USE OF MODS. THESE ARE USER ERRORS POINTED OUT IN THIS GUIDE AND THEREFORE IT IS YOUR FAULT.**
