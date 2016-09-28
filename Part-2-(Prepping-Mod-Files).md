@@ -17,7 +17,8 @@
 2. **Create a folder called `smash1` and `smash2` inside of the folder `saltysd`.**     
 *Folders `smash1` and `smash2` are only necessary for multiple mod setups.
 3. Inside of `smash#`, make a text file named `desc`. Put the mod name inside desc.txt. (Turbo'd or Neos) This labels the folders within Smash Selector.
-4. You should see folders something like [this](http://i.imgur.com/1MUQsYm.jpg) in Turbo'd or Neos' files.    
+4. You should see folders something like this in Turbo'd or Neos' files.
+![](http://i.imgur.com/WCaBCCg.jpg)    
 *Don't worry if you don't have all these folders. It won't matter until you have files for those folders.
 5. Drag the content of `Turbo'd` or `Neos` into one of the `smash#` folders. There should only be one set per folder.  
 **DO NOT MIX TURBO'D AND NEOS OR ANY MODPACKS TOGETHER.***
