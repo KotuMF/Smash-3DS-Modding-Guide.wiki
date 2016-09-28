@@ -8,7 +8,7 @@
 **Instructions**
 
 **What you need**
-* Your **LEGAL** copy of `Super Smash Bros. for Nintendo 3DS`
+* Your **LEGAL** copy of `Super Smash Bros. for Nintendo 3DS` updated to v1.1.6
 * SSB4 [Turbo'd](https://gbatemp.net/threads/continuing-smash-bros-turbod.427636/) **and/or** SSB4 [Neos](http://pastebin.com/SHGuC7gQ)
 * [Smash Selector](https://gbatemp.net/attachments/smash-selector-zip.55064/)
 
@@ -31,3 +31,10 @@
 
 Here's what it should look like on your SD Card:
 
+![](http://i.imgur.com/1oNWkQQ.png)
+
+![](http://i.imgur.com/3ZvCtOL.jpg)
+
+Inside of `smash#`:
+
+![](http://i.imgur.com/WCaBCCg.jpg)
