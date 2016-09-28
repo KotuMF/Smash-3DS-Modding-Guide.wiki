@@ -1,5 +1,5 @@
 
-### **Please ensure you have your CFW settings enabled in `[Part 1](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Part-1--(CFW-Settings))` to save yourself from error later.**
+### **Please ensure you have your CFW settings enabled in [Part 1](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Part-1--(CFW-Settings)) to save yourself from error later.**
 
 ---
 
