@@ -34,6 +34,8 @@ Here's what it should look like on your SD Card:
 
 ![](http://i.imgur.com/1oNWkQQ.png)
 
+Inside of `saltysd`:
+
 ![](http://i.imgur.com/3ZvCtOL.jpg)
 
 Inside of `smash#`:
