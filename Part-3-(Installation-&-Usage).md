@@ -12,7 +12,11 @@
 3. **Once you have `Smash Selector` open, it should look like this.**  
 ![](http://i.imgur.com/MDl5HwE.png)
 4. **Press (Select) to download the latest `SaltySD` files.** It will download in the order of `JPN`, `USA`, then `EU`. **Be patient as it doesn't tell you its progress.**
-5. The bottom of the screen should show `Desc`, `Version Slot:`, and `Launch`. **Use Up & Down to change what Smash uses to `Launch`. Use Left and Right to change the `Version Slot` uses. When changing the version slot, your `desc.txt` will be displayed with the text you put in it.** If correct it should show `Turbo'd` or `Neos` or whatever you've decided to put in the `desc.txt` file.
+5. The bottom of the screen should show `Desc`, `Version Slot:`, and `Launch`.   
+**Use Up & Down to change what Smash uses to `Launch`.   
+Use Left and Right to change the `Version Slot` uses.   
+When changing the version slot, your `desc.txt` will be displayed with the text you put in it.**   
+If correct it should show `Turbo'd` or `Neos` or whatever you've decided to put in the `desc.txt` file.
 6. Press (Y) to select SaltySD files. **Smash Selector should say `SaltySD is currently selected.`**  
 **You can change slots freely. No need to press (Y) every time to apply your mods.**
 7. Press (A) to launch!
