@@ -21,7 +21,7 @@
  - **Smash Selector should say `SaltySD is currently selected.`**  
  - **You can change slots freely. No need to press (Y) every time to apply your mods.**
 7. Press (A) to launch!
- - You don't need to use Smash Selector every time to play Smash with mods. Just launch your game normally and the mods will be automatically applied.
+ - **You don't need to use Smash Selector every time to play Smash with mods. Just launch your game normally and the mods will be automatically applied.**
 
 **If you're using one of the mods supplied, here's what `Turbo'd` and `Neos` look like!**
 ![](http://i.imgur.com/QtFCQVb.jpg)
