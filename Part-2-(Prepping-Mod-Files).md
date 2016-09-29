@@ -44,3 +44,7 @@ Inside of `smash#`:
 ![](http://i.imgur.com/cDtRY5A.jpg)
 
 **Again, don't worry if your mod doesn't come with all these folders. Only certain mods need them.**
+
+Inside of `desc.txt`:
+
+![](http://i.imgur.com/BVPZwQX.jpg)
