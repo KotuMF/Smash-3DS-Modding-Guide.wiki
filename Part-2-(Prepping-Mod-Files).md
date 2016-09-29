@@ -16,7 +16,8 @@
 1. Create a folder called `saltysd` on the root of your SD card.
 2. **Create a folder called `smash1` and `smash2` inside of the folder `saltysd`.**     
  - Folders `smash1` and `smash2` are only necessary for multiple mod setups.
-3. Inside of `smash#`, make a text file named `desc`. Put the mod name inside desc.txt. (Turbo'd or Neos) This labels the folders within Smash Selector.
+3. **Inside of `smash#`, make a text file named `desc`. Put the mod name inside desc.txt. (Turbo'd or Neos) This labels the folders within Smash Selector.**  
+![](http://i.imgur.com/BVPZwQX.jpg)
 4. You should see folders something like this in Turbo'd or Neos' files.
 ![](http://i.imgur.com/WCaBCCg.jpg)    
  - *Don't worry if you don't have all these folders. It won't matter until you have files for those folders.*
