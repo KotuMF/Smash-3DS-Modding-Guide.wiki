@@ -48,3 +48,10 @@ Inside of `smash#`:
 Inside of `desc.txt`:
 
 ![](http://i.imgur.com/BVPZwQX.jpg)
+
+---
+
+**You may now proceed.**
+
+* [Previous Part](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Part-1--(CFW-Settings))
+* [Next Part](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Part-3-(Installation-&-Usage))
