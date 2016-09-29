@@ -6,6 +6,7 @@
 * 916253 (Adrian)
 * Pbanj
 * Nanashi
+* blackalabi
 
 Thank you fellow Discord members for helping me out!
 
@@ -20,4 +21,4 @@ Thank you fellow Discord members for helping me out!
 
 **I also definitely want to thank the testers!**
 
-* FloridaBoi
+* FloridaBoi - Used the guide in order to make a modpack before release!
