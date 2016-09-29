@@ -17,8 +17,11 @@
 **You can change slots freely. No need to press (Y) every time to apply your mods.**
 7. Press (A) to launch!
 
+**If you're using one of the mods supplied, here's what `Turbo'd` and `Neos` look like!
+![](http://i.imgur.com/QtFCQVb.jpg)
+
 ---
 
 ##### Section II - Usage
 
-Unfinished!
+
