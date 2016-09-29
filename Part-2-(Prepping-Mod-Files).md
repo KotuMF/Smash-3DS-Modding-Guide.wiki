@@ -21,7 +21,7 @@
 ![](http://i.imgur.com/WCaBCCg.jpg)    
  - *Don't worry if you don't have all these folders. It won't matter until you have files for those folders.*
 5. Drag the content of `Turbo'd` or `Neos` into one of the `smash#` folders. There should only be one set per folder.  
- - **DO NOT MIX TURBO'D AND NEOS OR ANY MODPACKS TOGETHER.***
+ - **DO NOT MIX TURBO'D AND NEOS OR ANY MODPACKS TOGETHER.[*]()**
 6. Put `Smash-Selector.cia` on the SD Card somewhere you can find it easily.
 
 ---
