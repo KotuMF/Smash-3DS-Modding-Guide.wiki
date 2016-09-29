@@ -40,6 +40,6 @@ Inside of `saltysd`:
 
 Inside of `smash#`:
 
-![](http://i.imgur.com/WCaBCCg.jpg)
+![](http://i.imgur.com/cDtRY5A.jpg)
 
 **Again, don't worry if your mod doesn't come with all these folders. Only certain mods need them.**
