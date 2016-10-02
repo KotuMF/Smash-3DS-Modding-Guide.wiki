@@ -5,7 +5,7 @@
 
 **NOTE:** If you've done everything correctly, the rest of this guide should be on the 3DS only.
 
-##### Section I - Installation
+##### **Final Instructions**
 
 1. **Use your favorite .cia installer like `FBI` to install Smash-Selector.cia.**
 2. Make sure it's installed and open `Smash Selector` on your Home Menu.
@@ -22,12 +22,9 @@
  - **You can change slots freely. No need to press (Y) every time to apply your mods.**
 7. Press (A) to launch!
  - **You don't need to use Smash Selector every time to play Smash with mods. Just launch your game normally and the mods will be automatically applied.**
+ - **You can switch between `smash#` folders to play different modpacks.**
+ - **If it appears to freeze, just wait. It is applying the mods as you switch slots.**
+
 
 **If you're using one of the mods supplied, here's what `Turbo'd` and `Neos` look like!**
 ![](http://i.imgur.com/QtFCQVb.jpg)
-
----
-
-##### Section II - Usage
-
-
