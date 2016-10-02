@@ -24,7 +24,7 @@
  - **You don't need to use Smash Selector every time to play Smash with mods. Just launch your game normally and the mods will be automatically applied.**
  - **You can switch between `smash#` folders to play different modpacks.**
  - **If it appears to freeze, just wait. It is applying the mods as you switch slots.**
-
+ - If you crash after the title screen, check the [Troubleshooting](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Troubleshooting#my-game-crashes-after-the-title-screen).
 
 **If you're using one of the mods supplied, here's what `Turbo'd` and `Neos` look like!**
 ![](http://i.imgur.com/QtFCQVb.jpg)
