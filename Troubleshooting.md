@@ -7,6 +7,6 @@ If all fails, backup your save using a Save Manager such as `JKSM` and delete th
 ---
 
 ## My game crashes after the title screen!
-### Credit goes to: ih8ih8sn0w
+##### Credit goes to: ih8ih8sn0w
 
 **Backup** your save of Smash and delete it. Boot into the game.
