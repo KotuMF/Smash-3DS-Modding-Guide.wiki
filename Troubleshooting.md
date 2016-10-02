@@ -10,3 +10,5 @@ If all fails, backup your save using a Save Manager such as `JKSM` and delete th
 ##### Credit goes to: ih8ih8sn0w
 
 **Backup** your save of Smash and delete it. Boot into the game.
+
+Another cause could be corrupted files in `/ui/` or `/sound/` folders.
