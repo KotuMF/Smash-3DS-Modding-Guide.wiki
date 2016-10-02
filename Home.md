@@ -1,7 +1,5 @@
 Welcome to my Smash 4 3DS Modding wiki!
 
-**This guide needs *your* help seeding [these]() files for the Smash 4 3DS Modding Community! (If it exists...)**
-
 **Please read this Home Page before you begin.**
 
 ---
