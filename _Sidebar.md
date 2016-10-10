@@ -15,3 +15,7 @@
 ---
 
 * [Credits](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Credits)
+
+---
+
+* [Creator's Guide](https://github.com/KotuMF/Smash-3DS-Modding-Guide/wiki/Creator's-Guide)
