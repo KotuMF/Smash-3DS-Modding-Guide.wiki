@@ -11,7 +11,7 @@
 * Your **LEGAL** copy of `Super Smash Bros. for Nintendo 3DS` updated to `v1.1.6`  
 ![](https://cdn.discordapp.com/attachments/230546004007583746/230546488973852672/unknown.png)
 * SSB4 [Turbo'd](https://gbatemp.net/threads/continuing-smash-bros-turbod.427636/) **and/or** SSB4 [Neos](http://pastebin.com/SHGuC7gQ)
-* [Smash Selector](https://gbatemp.net/attachments/smash-selector-cia-zip.67164/) [(O3DS Download)](https://www.dropbox.com/s/a0bkk05lvc2h55u/Smash-Selector.zip?dl=1)
+* Smash Selector [(N3DS Download)](https://gbatemp.net/attachments/smash-selector-cia-zip.67164/) [(O3DS Download)](https://www.dropbox.com/s/a0bkk05lvc2h55u/Smash-Selector.zip?dl=1)
 * **OPTIONAL:** [FTP](https://github.com/mtheall/ftpd/releases) or microSD Management for wireless file transfers. **You just have to be patient.**
 
 ##### Section I - Preparing files
