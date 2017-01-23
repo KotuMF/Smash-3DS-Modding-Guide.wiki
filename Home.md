@@ -1,6 +1,6 @@
-Welcome to my Smash 4 3DS Modding wiki!
-
 # OUTDATED BY NEW SMASH SELECTOR VERSION.
+
+Welcome to my Smash 4 3DS Modding wiki!
 
 **Please read this Home Page before you begin.**
 
